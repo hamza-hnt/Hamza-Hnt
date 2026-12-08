@@ -27,5 +27,3 @@
 - **[ARCL](https://arcl.mindsept.fr/)** runs applications on Azure with PostgreSQL failover across two private OpenStack sites.
 
 **Beyond code** · Maths, weightlifting, philosophy, quantum physics, and cinema.
-
-I played basketball for ten years. Two highlights were Euro Pacé and representing TIBU Maroc at Globasket.
